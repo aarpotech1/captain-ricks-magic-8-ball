@@ -15,6 +15,14 @@ PRICE: $1 — full version, unlimited questions, yours.
 DEMO: 5 questions free, then it stops and says so, stated plainly
 on the page.
 
+1000+ ORACLE DICTIONARY EDITION (added 2026-12-25):
+magic-8-ball-1000.html — Captain Rick's Magic 8-Ball, 1,000+ Oracle
+Dictionary Edition. 1,302 unique entries across 7 categories, a
+searchable Oracle Dictionary tab, and recalibrated question-type
+routing. Open that file in a browser. The original demo and full
+editions in this folder stand unchanged. Same AARPOTECH Attribution
+License; the credit rides on the page.
+
 Built at Captain Rick's word, 2026-12-23.
 
 NOTES & CREDITS
